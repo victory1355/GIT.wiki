@@ -1,6 +1,8 @@
-# Windows下的vimrc和Ubuntu下的vimrc:
+# Windows开发环境下的vimrc和Ubuntu开发环境下的vimrc:
 
-Windows：
+## Windows：_vimrc
 
 
+## 
+***
 Ubuntu：vimrc
