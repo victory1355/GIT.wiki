@@ -1,1 +1,1 @@
-****Welcome to my vim_config wiki!
+# Welcome to my vim_config wiki!
